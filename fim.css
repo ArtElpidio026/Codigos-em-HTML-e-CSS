@@ -1,0 +1,22 @@
+body{
+    background-color:rgb(37, 39, 59) ;
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    position: relative;
+    top: 50px;
+}
+.p1{
+    display: inline-block;
+background-color:white;
+padding: 6px 5px;
+border-radius: 60px;
+text-decoration: none;
+position: relative;
+margin-top: 0;
+}
+.logo-fim{
+    margin-top: 0;
+height: 120px;
+width: auto;
+}
